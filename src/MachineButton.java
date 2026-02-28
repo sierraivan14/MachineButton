@@ -24,4 +24,22 @@ public class MachineButton {
         initComponents();
     }
     
+    private void initComponents(){
+        configure();
+        assemble();
+        deploy();
+    }
+    
+    private void configure(){
+        
+    }
+    
+    private void assemble(){
+        
+    }
+    
+    public void deploy(){
+        
+    }
+            
 }
