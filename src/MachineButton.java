@@ -12,6 +12,11 @@ public class MachineButton {
     private JLabel jugo;
     private JLabel galletas;
     private JLabel chicle;
+    
+    
+    public static void main(String[] args) {
+        new MachineButton();
+    }
 
     public MachineButton(){
         ventana = new JFrame();
@@ -43,24 +48,31 @@ public class MachineButton {
         fondo.setBounds(0, 0, 500, 500);
         
         coca.setIcon(new ImageIcon(ruta + "coca.png"));
-        coca.setBounds(0, 0, 50, 115);
+        coca.setBounds(10, 10, 50, 115);
         
         jugo.setIcon(new ImageIcon(ruta + "jugo.png"));
-        jugo.setBounds(0, 0, 50, 115);
+        jugo.setBounds(10, 140, 63, 120);
         
         galletas.setIcon(new ImageIcon(ruta + "galletas.png"));
-        galletas.setBounds(0, 0, 50, 115);
+        galletas.setBounds(10, 270, 70, 69);
         
         chicle.setIcon(new ImageIcon(ruta + "chicle.png"));
-        chicle.setBounds(0, 0, 50, 115);
+        chicle.setBounds(10, 360, 70, 70);
+        
+        boton.setIcon(new ImageIcon(ruta + "palanca.png"));
+        boton.setBounds(10, 300 , 50, 50);
     }
     
     private void assemble(){
-       
+       ventana.getContentPane().add(coca);
+       ventana.getContentPane().add(jugo);
+       ventana.getContentPane().add(galletas);
+       ventana.getContentPane().add(chicle);
+       ventana.getContentPane().add(fondo);
     }
     
     public void deploy(){
-        
+        ventana.setVisible(true);
     }
     
 }
